@@ -1,0 +1,71 @@
+
+body {
+  background-color: #000;
+  color: #fff;
+  text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #0073e6, 0 0 20px #0073e6, 0 0 25px #0073e6, 0 0 30px #0073e6, 0 0 35px #0073e6;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-around;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #00BFFF; /* Deep Sky Blue */
+  text-shadow: 0 0 5px #00BFFF, 0 0 10px #00BFFF, 0 0 15px #00BFFF;
+}
+
+.game-container {
+  position: relative;
+  width: 800px; /* Match canvas width */
+  height: 600px; /* Match canvas height */
+  margin: 0 auto; /* Center the container */
+}
+
+.game-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/llama.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.2;
+  z-index: -1; /* Place it behind the canvas */
+}
+
+canvas {
+  background-color: transparent;
+  border: 2px solid #fff;
+  box-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #0073e6, 0 0 40px #0073e6, 0 0 50px #0073e6, 0 0 60px #0073e6, 0 0 70px #0073e6;
+}
+
+.game-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.controls-box {
+  border: 2px solid #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #0073e6, 0 0 40px #0073e6;
+  width: 200px;
+}
+
+.controls-box h3 {
+  margin-top: 0;
+  color: #00BFFF;
+  text-shadow: 0 0 5px #00BFFF, 0 0 10px #00BFFF;
+}
